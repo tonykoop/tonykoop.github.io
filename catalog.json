@@ -1,0 +1,745 @@
+[
+  {
+    "name": "Ashiko",
+    "question": "Follow eighteen staves from glue-up to a goatskin head held by three steel rings and a Mali weave.",
+    "topic": "Woodworking",
+    "image": "assets/gallery/ashiko-drum-workshop.webp",
+    "caption": "Finished ashiko at the booth",
+    "credit": "Workshop archive",
+    "slug": "ashiko-drum-workshop",
+    "family": "Percussion",
+    "revision": "133a599012c636f594161f6a9434847af8934e47",
+    "url": "https://tonykoop.github.io/ashiko-drum-workshop/explorer.html",
+    "kind": "Workshop"
+  },
+  {
+    "name": "Bass surface drum",
+    "slug": "bass-surface-drum",
+    "family": "Percussion",
+    "revision": "0cb9b3c300f5e19c67837a218bba548eb46daa13",
+    "url": "https://tonykoop.github.io/bass-surface-drum/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Bowed frame drum",
+    "slug": "bowed-frame-drum",
+    "family": "Percussion",
+    "revision": "5c78dcb7634e1d04da4b8cfb53f0aa9b71db302d",
+    "url": "https://tonykoop.github.io/bowed-frame-drum/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Cajón",
+    "question": "Where does the extra depth come from?",
+    "topic": "Woodworking",
+    "image": "assets/gallery/cajon.webp",
+    "caption": "Handmade cajón",
+    "credit": "<a href=\"https://commons.wikimedia.org/wiki/File:Homemade_caj%C3%B3n.jpg\">Luislema</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · WebP copy",
+    "slug": "cajon",
+    "family": "Percussion",
+    "revision": "bee43ae4cda9dcb36b004ee873b4b1f2e10386df",
+    "url": "https://tonykoop.github.io/cajon/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Djembe",
+    "question": "Compare a segmented stave with a stack of turned rings and listen to bowl resonance estimates.",
+    "slug": "djembe",
+    "family": "Percussion",
+    "image": "https://tonykoop.github.io/djembe/workshop/plate-0.webp",
+    "caption": "Workshop photograph",
+    "revision": "84906e9c148db77ab26043189584960fefcce0a8",
+    "url": "https://tonykoop.github.io/djembe/explorer.html",
+    "kind": "Workshop"
+  },
+  {
+    "name": "Dundun",
+    "question": "Follow the rope between two cowhide heads and print the Kenkeni study.",
+    "slug": "dundun",
+    "family": "Percussion",
+    "image": "https://tonykoop.github.io/dundun/workshop/plate-0.webp",
+    "caption": "Workshop photograph",
+    "revision": "86c08da45213608cccd4d9dc7d7a3d79731bb514",
+    "url": "https://tonykoop.github.io/dundun/explorer.html",
+    "kind": "Workshop"
+  },
+  {
+    "name": "Frame drum",
+    "question": "Does a bent rim stay round after release?",
+    "topic": "Membranes",
+    "image": "assets/gallery/frame-drum.webp",
+    "caption": "Bodhrán, an Irish frame drum",
+    "credit": "<a href=\"https://commons.wikimedia.org/wiki/File:177-Bodhran-Hinnerk-Ruemenapf-0037-p70.jpg\">Hinnerk Ruemenapf</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a> · WebP copy",
+    "slug": "frame-drum",
+    "family": "Percussion",
+    "revision": "c63abfb1c94f86e4fd7bbf86693af1ad6b201715",
+    "url": "https://github.com/tonykoop/frame-drum",
+    "kind": "Project files"
+  },
+  {
+    "name": "Pedestal drum stack",
+    "slug": "modular-pedestal-drum-stack",
+    "family": "Percussion",
+    "revision": "ad095beb25179c9cbb3497dcb71d16bf095b6a21",
+    "url": "https://tonykoop.github.io/modular-pedestal-drum-stack/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Udu",
+    "question": "How does the side port change the bass pulse?",
+    "topic": "Vessels",
+    "image": "assets/gallery/udu.webp",
+    "caption": "Udu",
+    "credit": "<a href=\"https://commons.wikimedia.org/wiki/File:Udu.jpg\">Melligem</a> · public domain · WebP copy",
+    "slug": "udu",
+    "family": "Percussion",
+    "revision": "82ff04aa2cee9dfba2829b4cbc833086fc588692",
+    "url": "https://github.com/tonykoop/udu",
+    "kind": "Project files"
+  },
+  {
+    "name": "Steel tongue drum",
+    "slug": "steel-tongue-drum",
+    "family": "Idiophones",
+    "revision": "e911235a79a0603ef77af429571510530a1a2eb9",
+    "url": "https://tonykoop.github.io/steel-tongue-drum/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Wooden tongue drum",
+    "slug": "tongue-drum",
+    "family": "Idiophones",
+    "revision": "d6c613461195635732cdc601b5b77977aeaad2ca",
+    "url": "https://github.com/tonykoop/tongue-drum",
+    "kind": "Project files"
+  },
+  {
+    "name": "Tunable snare array",
+    "slug": "tunable-snare-frame-array",
+    "family": "Percussion",
+    "revision": "b64ff213299e641f2d5f4efc99e362d3140a15c9",
+    "url": "https://tonykoop.github.io/tunable-snare-frame-array/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Wood-shell tongue drum",
+    "question": "Will the slotted lid seat evenly on the stave shell?",
+    "topic": "Woodworking",
+    "image": "assets/gallery/wood-shell-tongue-drum.svg",
+    "caption": "Slotted plate over a wooden cavity",
+    "credit": "Concept drawing",
+    "slug": "wood-shell-tongue-drum",
+    "family": "Idiophones",
+    "revision": "0bbef6204d2516c62dc61eeb2bf2fa7e7b67b436",
+    "url": "https://github.com/tonykoop/wood-shell-tongue-drum",
+    "kind": "Project files"
+  },
+  {
+    "name": "Array mbira",
+    "slug": "array-mbira",
+    "family": "Idiophones",
+    "revision": "945ee53cd083d938aa2dd5f97868bafb25129532",
+    "url": "https://tonykoop.github.io/array-mbira/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Carillon",
+    "slug": "carillon",
+    "family": "Idiophones",
+    "revision": "7dca34325f17f51d09da52789748bea3fd91f3ed",
+    "url": "https://tonykoop.github.io/carillon/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Celesta",
+    "slug": "celesta",
+    "family": "Idiophones",
+    "revision": "f3ebf09db3eb530b139d51cd4c5cc8fb4c6be32d",
+    "url": "https://tonykoop.github.io/celesta/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Ceramic sound vessel",
+    "question": "Can the shallow dome survive shrinkage without losing its fields?",
+    "topic": "Vessels",
+    "image": "assets/gallery/ceramic-hang.svg",
+    "caption": "CHG-P3 · Five-zone dome",
+    "credit": "Concept drawing",
+    "slug": "ceramic-hang",
+    "family": "Idiophones",
+    "revision": "7833dab1154800aff6a3d61dbce87a8d7c72ae9a",
+    "url": "https://tonykoop.github.io/ceramic-hang/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Cristal Baschet",
+    "slug": "cristal-baschet",
+    "family": "Idiophones",
+    "revision": "8ddb884da032d5934fdd8122936ee9e584939aa8",
+    "url": "https://tonykoop.github.io/cristal-baschet/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Daxophone",
+    "slug": "daxophone",
+    "family": "Idiophones",
+    "revision": "3846754437eedaca3d66dcf54b58cc8b021a6140",
+    "url": "https://tonykoop.github.io/daxophone/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Duntong",
+    "question": "Will a tongue cut around the cylinder excite its neighbor?",
+    "topic": "Woodworking",
+    "image": "assets/gallery/duntong.svg",
+    "caption": "Eight tongues around a stave shell",
+    "credit": "Concept drawing",
+    "slug": "duntong",
+    "family": "Percussion",
+    "revision": "3228175ed8e0981c6f186b6a083e48a9848c6ec4",
+    "url": "https://tonykoop.github.io/duntong/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Glass armonica",
+    "slug": "glass-armonica",
+    "family": "Idiophones",
+    "revision": "fe9c5dd42e3faae1067c5eedadcc102f48ee978f",
+    "url": "https://tonykoop.github.io/glass-armonica/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Glass harp",
+    "slug": "glass-harp",
+    "family": "Idiophones",
+    "revision": "c40619b3c7fd7ee23af8cff8d4aa3577610f1f07",
+    "url": "https://tonykoop.github.io/glass-harp/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Glockenspiel",
+    "question": "Where should the support pins meet a metal bar?",
+    "topic": "Bars",
+    "image": "assets/gallery/glockenspiel.webp",
+    "caption": "Glockenspiel",
+    "credit": "<a href=\"https://commons.wikimedia.org/wiki/File:Glockenspiel-malletech.jpg\">flamurai</a> · public domain · WebP copy",
+    "slug": "glockenspiel",
+    "family": "Idiophones",
+    "revision": "13805ab94dee4019276c1724a8144456b2204107",
+    "url": "https://tonykoop.github.io/glockenspiel/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Handpan",
+    "slug": "handpan",
+    "family": "Idiophones",
+    "revision": "4628f9067d271fda414919241fb43f46c3289a18",
+    "url": "https://tonykoop.github.io/handpan/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Jal tarang",
+    "slug": "jal-tarang",
+    "family": "Idiophones",
+    "revision": "edc89085010241cb3f006599a2ad2c62a41d0aee",
+    "url": "https://tonykoop.github.io/jal-tarang/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Marimba",
+    "question": "How does the arch affect a bar and its first overtone?",
+    "topic": "Bars",
+    "image": "assets/gallery/marimba.webp",
+    "caption": "Marimba One 4000 series",
+    "credit": "<a href=\"https://commons.wikimedia.org/wiki/File:Marimba_One_4000_Series.jpg\">Marimbaone</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a> · WebP copy",
+    "slug": "marimba",
+    "family": "Idiophones",
+    "revision": "b1eb213a8beab0ef3ce7bc1e601d75ddc4a2f3ab",
+    "url": "https://tonykoop.github.io/marimba/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Music box",
+    "slug": "music-box",
+    "family": "Idiophones",
+    "revision": "d35a57cea24c7c5041a046e47f2e8cf5b9c2c1fc",
+    "url": "https://tonykoop.github.io/music-box/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Musical saw",
+    "slug": "musical-saw",
+    "family": "Idiophones",
+    "revision": "9265f860c9bb49b08475d26e3a29afcb3ffe8ddd",
+    "url": "https://tonykoop.github.io/musical-saw/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Slit drum bank",
+    "slug": "tuned-slit-drum-bank",
+    "family": "Idiophones",
+    "revision": "57f9b86bb1f4fe2bbba26095593581aff30cbb60",
+    "url": "https://tonykoop.github.io/tuned-slit-drum-bank/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Waterphone",
+    "slug": "waterphone",
+    "family": "Idiophones",
+    "revision": "5fa57b2ffd9af9124a76f2ef5fc3b2832669fc73",
+    "url": "https://tonykoop.github.io/waterphone/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Wooden sound vessel",
+    "question": "Can a wooden field sustain a note above a small bowl?",
+    "topic": "Vessels",
+    "image": "assets/gallery/wooden-hang.svg",
+    "caption": "WHG-P4 plan and schematic section",
+    "credit": "Design table and OpenSCAD study",
+    "slug": "wooden-hang",
+    "family": "Idiophones",
+    "revision": "19933b226e27e902e496e5944f43ed68c15cfd76",
+    "url": "https://tonykoop.github.io/wooden-hang/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Xylophone",
+    "question": "How well does the first bar predict the other 24?",
+    "topic": "Bars",
+    "image": "assets/gallery/xylophone.webp",
+    "caption": "Xylophone",
+    "credit": "<a href=\"https://commons.wikimedia.org/wiki/File:Xylophone.jpg\">Roumpf</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a> · WebP copy",
+    "slug": "xylophone",
+    "family": "Idiophones",
+    "revision": "8aa5bbae3312ba5a0756fcaf6bcae1c1d951ac2e",
+    "url": "https://github.com/tonykoop/xylophone",
+    "kind": "Project files"
+  },
+  {
+    "name": "Acoustic violin",
+    "slug": "acoustic-violin",
+    "family": "Strings",
+    "revision": "cb2ab643149f9a311e05af14ea1eb67c03b7ff02",
+    "url": "https://github.com/tonykoop/acoustic-violin",
+    "kind": "Project files"
+  },
+  {
+    "name": "Clavichord",
+    "slug": "clavichord",
+    "family": "Strings",
+    "revision": "1fe62b9493c41ae07af1fc0d892b0956e243f3bd",
+    "url": "https://tonykoop.github.io/clavichord/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Electric violin",
+    "slug": "electric-violin",
+    "family": "Strings",
+    "revision": "b728aff47f07b35d28a878a87bc3d2c326310d38",
+    "url": "https://github.com/tonykoop/electric-violin",
+    "kind": "Project files"
+  },
+  {
+    "name": "Erhu",
+    "slug": "erhu",
+    "family": "Strings",
+    "revision": "ff897c96ab3c06fef95d6ff1ea354aa723b1ed4a",
+    "url": "https://github.com/tonykoop/erhu",
+    "kind": "Project files"
+  },
+  {
+    "name": "Floor harp",
+    "slug": "floor-harp",
+    "family": "Strings",
+    "revision": "3a9a24afc25514cba926a8386fd772a8a8d64745",
+    "url": "https://github.com/tonykoop/floor-harp",
+    "kind": "Project files"
+  },
+  {
+    "name": "Guzheng",
+    "question": "Slide one bridge and compare the playing length and the contact under each foot.",
+    "slug": "guzheng",
+    "family": "Strings",
+    "revision": "8ed7c170b4ee61dea6c5bdae9128ba057b386efe",
+    "url": "https://tonykoop.github.io/guzheng/explorer.html",
+    "kind": "Workshop"
+  },
+  {
+    "name": "Harpsichord",
+    "slug": "harpsichord",
+    "family": "Strings",
+    "revision": "89a193025e190ad72e5873e216240cdd680c1ca1",
+    "url": "https://tonykoop.github.io/harpsichord/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Hurdy-gurdy",
+    "slug": "hurdy-gurdy",
+    "family": "Strings",
+    "revision": "618ba1f9fcaf1c22651c6cd6324c757b7ebf4058",
+    "url": "https://tonykoop.github.io/hurdy-gurdy/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Kora",
+    "question": "Follow a restoration and examine how string angles change the load on the bridge.",
+    "slug": "kora",
+    "family": "Strings",
+    "image": "https://tonykoop.github.io/kora/workshop/photos/garden.webp",
+    "caption": "Workshop photograph",
+    "revision": "6356c72b313b1598311a62a8f10efb9a65d236c8",
+    "url": "https://tonykoop.github.io/kora/explorer.html",
+    "kind": "Workshop"
+  },
+  {
+    "name": "Lyre",
+    "slug": "lyre",
+    "family": "Strings",
+    "revision": "fbef758cf0a7412575c2bbfd68f2a7f531ce1255",
+    "url": "https://github.com/tonykoop/lyre",
+    "kind": "Project files"
+  },
+  {
+    "name": "Marxophone",
+    "slug": "marxophone",
+    "family": "Strings",
+    "revision": "0c993920e7218775453d7ea66dee8e25fd645211",
+    "url": "https://tonykoop.github.io/marxophone/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Modern konghou",
+    "slug": "konghou",
+    "family": "Strings",
+    "revision": "056ca6ec85b53f32fbf5e8714c75c0395bbe343a",
+    "url": "https://github.com/tonykoop/konghou",
+    "kind": "Project files"
+  },
+  {
+    "name": "Ngoni",
+    "slug": "ngoni",
+    "family": "Strings",
+    "revision": "2e31178635a4746b61970b8124015cc5545eae72",
+    "url": "https://github.com/tonykoop/ngoni",
+    "kind": "Project files"
+  },
+  {
+    "name": "Nyckelharpa",
+    "slug": "nyckelharpa",
+    "family": "Strings",
+    "revision": "db3a6f4125bf20856a748e88dcccccd5edd4045d",
+    "url": "https://tonykoop.github.io/nyckelharpa/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Octobass",
+    "slug": "octobass",
+    "family": "Strings",
+    "revision": "747692dfdca4ec9402a26db7ebaf0a37977df031",
+    "url": "https://tonykoop.github.io/octobass/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Pianola",
+    "slug": "pianola",
+    "family": "Strings",
+    "revision": "c0776788b7c052eaa9fae6618042fbec293997cd",
+    "url": "https://tonykoop.github.io/pianola/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Pipa",
+    "slug": "pipa",
+    "family": "Strings",
+    "revision": "0b8216dc41c492f3f5f0565703b5db5fbdbfdbf9",
+    "url": "https://github.com/tonykoop/pipa",
+    "kind": "Project files"
+  },
+  {
+    "name": "Sambuca",
+    "question": "Follow 13 diagonals from the boat deck to the upright mast.",
+    "slug": "sambuca",
+    "family": "Strings",
+    "revision": "a68d59c28240691dd9a958c7e0a991d3971c60f2",
+    "url": "https://tonykoop.github.io/sambuca/explorer.html",
+    "kind": "Workshop"
+  },
+  {
+    "name": "Tromba marina",
+    "slug": "tromba-marina",
+    "family": "Strings",
+    "revision": "e8f2910576dabca480056ee9d33d350d6c5dcda9",
+    "url": "https://tonykoop.github.io/tromba-marina/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Wheelharp",
+    "slug": "wheelharp",
+    "family": "Strings",
+    "revision": "05b63997803762a368ee565ba8b40cc270a4a05b",
+    "url": "https://tonykoop.github.io/wheelharp/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Andean duct flutes",
+    "question": "How does the windway meet the splitting edge?",
+    "topic": "Voicing",
+    "image": "assets/gallery/andean-duct-flutes.webp",
+    "caption": "Tarka",
+    "credit": "<a href=\"https://commons.wikimedia.org/wiki/File:Tarka_vertical.jpg\">Guanucoluis</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a> · rotated · WebP copy",
+    "slug": "andean-duct-flutes",
+    "family": "Woodwind",
+    "revision": "0fb5421a8f8d66c65ff5c21e87710d058a77ed0e",
+    "url": "https://tonykoop.github.io/andean-duct-flutes/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Barrel organ",
+    "slug": "barrel-organ",
+    "family": "Woodwind",
+    "revision": "68ba3d2ca6e5e5efe4a884508e281dc550921bb3",
+    "url": "https://tonykoop.github.io/barrel-organ/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Chalumeau",
+    "slug": "chalumeau",
+    "family": "Woodwind",
+    "revision": "52924936d782e2c36d25e46de61938024bcdcfdb",
+    "url": "https://github.com/tonykoop/chalumeau",
+    "kind": "Project files"
+  },
+  {
+    "name": "Clarinet",
+    "slug": "clarinet",
+    "family": "Woodwind",
+    "revision": "56d72da43d2fa84a4ed1b30de868b90cffe368ed",
+    "url": "https://github.com/tonykoop/clarinet",
+    "kind": "Project files"
+  },
+  {
+    "name": "Didgeridoo",
+    "question": "Watch two agave stalks being hollowed and played, then compare 24 keys.",
+    "slug": "didgeridoo",
+    "family": "Woodwind",
+    "image": "https://tonykoop.github.io/didgeridoo/workshop/plate-0.webp",
+    "caption": "Workshop photograph",
+    "revision": "4dadbc8fd568cb58a59282504fcdb6167c94ea29",
+    "url": "https://tonykoop.github.io/didgeridoo/explorer.html",
+    "kind": "Workshop"
+  },
+  {
+    "name": "Duduk",
+    "slug": "duduk",
+    "family": "Woodwind",
+    "revision": "28107633ce46770177f0e84a9d1c3c7d8e4c87a2",
+    "url": "https://github.com/tonykoop/duduk",
+    "kind": "Project files"
+  },
+  {
+    "name": "Wooden flutes",
+    "question": "Hear five woods and follow a breath from the block to the splitting edge.",
+    "topic": "Woodworking",
+    "image": "assets/gallery/flutes.webp",
+    "caption": "Workshop photograph",
+    "credit": "",
+    "slug": "flutes",
+    "family": "Woodwind",
+    "revision": "5b2dc637c16bf2c4407242e0aa5e405c08fdae79",
+    "url": "https://tonykoop.github.io/flutes/explorer.html",
+    "kind": "Workshop"
+  },
+  {
+    "name": "Fujara",
+    "question": "Take apart the G2 head and hear what changes as you climb the registers.",
+    "slug": "fujara",
+    "family": "Woodwind",
+    "revision": "f341096d011408b361793bc09e9f574a6c5ddadb",
+    "url": "https://tonykoop.github.io/fujara/explorer.html",
+    "kind": "Workshop"
+  },
+  {
+    "name": "Gemshorn",
+    "question": "What volume remains after the block goes in?",
+    "topic": "Voicing",
+    "image": "assets/gallery/gemshorn.webp",
+    "caption": "Alto gemshorn",
+    "credit": "<a href=\"https://commons.wikimedia.org/wiki/File:Gemshorn_Alt.jpg\">RiderOfRohan1981</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a> · WebP copy",
+    "slug": "gemshorn",
+    "family": "Woodwind",
+    "revision": "cfe1653c0dcc849fa548f2847d486847f0a33394",
+    "url": "https://github.com/tonykoop/gemshorn",
+    "kind": "Project files"
+  },
+  {
+    "name": "Great Highland bagpipe",
+    "question": "Listen to the pulse between two tenor drones as they approach unison.",
+    "topic": "Reeds",
+    "image": "assets/gallery/great-highland-bagpipe.webp",
+    "caption": "Piper with Great Highland bagpipe",
+    "credit": "<a href=\"https://commons.wikimedia.org/wiki/File:HighlandersPiperMajor.jpg\">Chris 73</a> · public domain · WebP copy",
+    "slug": "great-highland-bagpipe",
+    "family": "Woodwind",
+    "revision": "d99c96014530da6ef08fb088200d47a7049a7776",
+    "url": "https://tonykoop.github.io/great-highland-bagpipe/explorer.html",
+    "kind": "Workshop"
+  },
+  {
+    "name": "Hulusi",
+    "slug": "hulusi",
+    "family": "Woodwind",
+    "revision": "fe99c82a11b2494b699900a33a815b547665986d",
+    "url": "https://github.com/tonykoop/hulusi",
+    "kind": "Project files"
+  },
+  {
+    "name": "Hydraulophone",
+    "slug": "hydraulophone",
+    "family": "Woodwind",
+    "revision": "3d241f6f5464843bd6967f1c3790a5a23d811982",
+    "url": "https://tonykoop.github.io/hydraulophone/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Irish flute",
+    "question": "Can both hands seal the six finger holes comfortably?",
+    "topic": "Woodworking",
+    "image": "assets/gallery/irish-flute.webp",
+    "caption": "Keyless Irish flute",
+    "credit": "<a href=\"https://commons.wikimedia.org/wiki/File:Irish_Flute_keyless.jpg\">Ganainm</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a> · rotated · WebP copy",
+    "slug": "irish-flute",
+    "family": "Woodwind",
+    "revision": "1ab6eadbaaa607ea082ac9e69f619d6a4bb16b1e",
+    "url": "https://tonykoop.github.io/irish-flute/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Kaval and alghosazi flutes",
+    "question": "How does the rim guide the air stream?",
+    "topic": "Voicing",
+    "image": "assets/gallery/kaval-alghosazi-flutes.webp",
+    "caption": "Bulgarian kaval in D",
+    "credit": "<a href=\"https://commons.wikimedia.org/wiki/File:Bulgarian_kaval_in_D,_Mopane.JPG\">Radoslavpaskalev</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a> · WebP copy",
+    "slug": "kaval-alghosazi-flutes",
+    "family": "Woodwind",
+    "revision": "a26aa546af241c84b7b47c274a55327de2db3a44",
+    "url": "https://tonykoop.github.io/kaval-alghosazi-flutes/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Drone flutes",
+    "question": "Can the drone stay steady as the melody climbs?",
+    "topic": "Voicing",
+    "image": "assets/gallery/drone-flutes.svg",
+    "caption": "Parallel drone and melody bores",
+    "credit": "Schematic",
+    "slug": "drone-flutes",
+    "family": "Woodwind",
+    "revision": "4dd1d4dfedbe67e84d0eb75b8713b1235532c343",
+    "url": "https://tonykoop.github.io/drone-flutes/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Portative organ",
+    "slug": "portative-organ",
+    "family": "Woodwind",
+    "revision": "64887ba6bef4ebb96d1f4a90fd5de51bed7a0c82",
+    "url": "https://tonykoop.github.io/portative-organ/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Sea organ",
+    "slug": "sea-organ",
+    "family": "Woodwind",
+    "revision": "eb4fd1c5e94e87204f819f5d45c395880144e02c",
+    "url": "https://tonykoop.github.io/sea-organ/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Shakuhachi",
+    "question": "Where should the chin meet the blowing edge?",
+    "topic": "Voicing",
+    "image": "assets/gallery/shakuhachi.svg",
+    "caption": "View of the blowing edge",
+    "credit": "Schematic",
+    "slug": "shakuhachi",
+    "family": "Woodwind",
+    "revision": "fc78f872cf44d5a7f18980e40c5bf3296b9e2ad9",
+    "url": "https://tonykoop.github.io/shakuhachi/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Sheng",
+    "slug": "sheng",
+    "family": "Woodwind",
+    "revision": "f4fb822d4e0f11c7c1e57a34bb1554547b9d1575",
+    "url": "https://github.com/tonykoop/sheng",
+    "kind": "Project files"
+  },
+  {
+    "name": "Siku · zampoña",
+    "question": "How should adjacent notes alternate between the rows?",
+    "topic": "Voicing",
+    "image": "assets/gallery/siku-zampona.webp",
+    "caption": "Andean panpipes",
+    "credit": "<a href=\"https://commons.wikimedia.org/wiki/File:Antara_sikus.jpg\">Ana Orero</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · WebP copy",
+    "slug": "siku-zampona",
+    "family": "Woodwind",
+    "revision": "5240425c3c39f51973958a7b77e6b5e039976f49",
+    "url": "https://tonykoop.github.io/siku-zampona/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Ocarina",
+    "question": "How much pitch change does one opening buy?",
+    "topic": "Vessels",
+    "image": "assets/gallery/ocarina.webp",
+    "caption": "Transverse ocarina",
+    "credit": "<a href=\"https://commons.wikimedia.org/wiki/File:2016-01_Ocarina_front.jpg\">0x010C</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · WebP copy",
+    "slug": "ocarina",
+    "family": "Woodwind",
+    "revision": "8edee55bb0058d1a29eb2d2a01b1569c678ed457",
+    "url": "https://tonykoop.github.io/ocarina/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Transverse flute",
+    "question": "What changes when the head stopper moves?",
+    "topic": "Voicing",
+    "image": "assets/gallery/transverse-flute.webp",
+    "caption": "Shinobue and transverse flutes",
+    "credit": "<a href=\"https://commons.wikimedia.org/wiki/File:Shinobue_and_other_flutes-3.jpg\">Yasuhiko Sano, Buffet Crampon, Yamaha and Gisbert König</a> · public domain · WebP copy",
+    "slug": "transverse-flute",
+    "family": "Woodwind",
+    "revision": "c8b27eb8815e1aff14f1b5ad9a9e218ec91fd5a8",
+    "url": "https://github.com/tonykoop/transverse-flute",
+    "kind": "Project files"
+  },
+  {
+    "name": "Vessel flutes",
+    "question": "How much does a longer port change the note?",
+    "topic": "Vessels",
+    "image": "assets/gallery/vessel-flutes.webp",
+    "caption": "Xun vessel flute",
+    "credit": "<a href=\"https://commons.wikimedia.org/wiki/File:Xunfront.jpg\">Badagnani</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a> · WebP copy",
+    "slug": "vessel-flutes",
+    "family": "Woodwind",
+    "revision": "328164645c4381cd4cd7e08f784ae8e58f6599ea",
+    "url": "https://tonykoop.github.io/vessel-flutes/explorer.html",
+    "kind": "Explorer"
+  },
+  {
+    "name": "Xiao",
+    "question": "Where can the lower hand reach on a long bore?",
+    "topic": "Voicing",
+    "image": "assets/gallery/xiao.webp",
+    "caption": "Xiao",
+    "credit": "<a href=\"https://commons.wikimedia.org/wiki/File:Xiao_Flute.jpg\">Xiao Li</a> · <a href=\"https://creativecommons.org/licenses/by-sa/2.5/\">CC BY-SA 2.5</a> · WebP copy",
+    "slug": "xiao",
+    "family": "Woodwind",
+    "revision": "d71d6b93061c3c07998dc35fadd83f80124c2d8b",
+    "url": "https://tonykoop.github.io/xiao/explorer.html",
+    "kind": "Explorer"
+  }
+]

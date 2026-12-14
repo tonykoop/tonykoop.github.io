@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+<title>WHG-P4 • Nine-field wooden sound vessel, study in plan and section</title>
+<defs><pattern id="grain" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><rect width="13" height="13" fill="#d9ad73"/><path d="M0 0v13" stroke="#8c643f"/></pattern>
+<g id="field"><ellipse rx="30" ry="22" fill="url(#grain)" stroke="#774324" stroke-width="2"/></g></defs>
+<rect width="800" height="500" fill="#f1ede1"/>
+<g fill="none" stroke="#533922" stroke-width="2.5">
+<circle cx="226" cy="245" r="201" fill="#f5dfbd"/><circle cx="226" cy="245" r="182"/><circle cx="226" cy="245" r="114" stroke-dasharray="4 7" stroke-width="1"/>
+<ellipse cx="226" cy="245" rx="43.55" ry="34.6" fill="url(#grain)"/>
+<g transform="translate(226 245)"><use href="#field" transform="translate(0 -114) scale(1.228)"/><use href="#field" transform="rotate(45) translate(0 -114) scale(1.156)"/><use href="#field" transform="rotate(90) translate(0 -114) scale(1.085)"/><use href="#field" transform="rotate(135) translate(0 -114) scale(1.013)"/><use href="#field" transform="rotate(180) translate(0 -114) scale(.94)"/><use href="#field" transform="rotate(225) translate(0 -114) scale(.87)"/><use href="#field" transform="rotate(270) translate(0 -114) scale(.798)"/><use href="#field" transform="rotate(315) translate(0 -114) scale(.726)"/></g>
+<path d="M461 216h310v10H461zM461 226Q481 299 590 299v-12Q502 285 477 226ZM771 226Q751 299 642 299v-12Q730 285 755 226Z" fill="url(#grain)"/>
+<path d="M461 190H771M461 181v18m310-18v18M616 300v32" stroke-width="1.5"/></g>
+<g font-family="Georgia,serif" text-anchor="middle" font-size="24" fill="#27392e">
+<text x="617" y="135">Plate &amp; cavity</text><text x="617" y="179">18 in</text><text x="617" y="358">Sound port</text><text x="226" y="483">Nine playing zones</text></g></svg>

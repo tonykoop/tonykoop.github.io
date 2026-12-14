@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 370"><title>Duntong • cylindrical side-wall tongue layout and end view</title>
+<rect width="600" height="370" fill="#f5efe1"/><g stroke="#683823" stroke-width="3"><path fill="#d4a16e" d="M86 52H280V298H86Z"/><path d="M110 52V298M160 52V298M209 52V298M258 52V298" stroke="#ac7740"/><g fill="#7d4129"><rect x="80" y="45" width="206" height="18"/><rect x="80" y="290" width="206" height="18"/></g>
+<path d="M93 236V96H109V236M130 235V105H155V235M179 235V119H206V235M228 236V134H248V236" stroke-width="5" fill="none"/>
+<circle cx="438" cy="172" r="95" fill="#bf834a"/><circle cx="438" cy="172" r="80" fill="#f5efe1"/>
+<path d="M438 77V92M438 252V267M343 172H358M518 172H533M371 105L382 116M495 229L505 239M371 239L382 228M494 116L505 105" stroke-width="5"/></g>
+<g font-family="Georgia" font-size="21" text-anchor="middle" fill="#392c1c"><text x="183" y="341">Side slots</text><text x="438" y="341">Eight positions</text></g></svg>

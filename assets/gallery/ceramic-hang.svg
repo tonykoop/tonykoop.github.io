@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 370"><title>Five-field ceramic concept in plan and section</title>
+<rect width="600" height="370" fill="#f5ede1"/>
+<g stroke="#873f2d" stroke-width="2.5" fill="#cb7851"><circle cx="172" cy="176" r="143"/><circle cx="172" cy="176" r="130" fill="#df9774"/><circle cx="172" cy="176" r="37" fill="#f6dcc1"/>
+<g fill="#edb594"><ellipse cx="172" cy="91" rx="38" ry="26"/><ellipse cx="172" cy="261" rx="38" ry="26"/><ellipse cx="88" cy="176" rx="26" ry="34"/><ellipse cx="256" cy="176" rx="26" ry="34"/></g>
+<path d="M340 174Q445 104 568 174Q557 210 477 218V209Q541 203 557 175Q453 121 351 175Q370 204 432 209V218Q362 213 340 174Z"/></g>
+<g fill="#4c372a" text-anchor="middle" font-size="21" font-family="Georgia"><text x="170" y="353">Five note fields</text><text x="450" y="118">Fired shell</text><text x="453" y="255">Bottom opening</text></g></svg>
