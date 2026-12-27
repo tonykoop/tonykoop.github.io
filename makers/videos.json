@@ -1,0 +1,532 @@
+[
+  {
+    "slug": "ashiko-drum-workshop",
+    "step": "Glue-up",
+    "title": "Dry fit a stave shell",
+    "creator": "Mollerup Amp Works",
+    "url": "https://www.youtube.com/watch?v=VY9K2IbAdec",
+    "question": "How does the jig keep the joints aligned as pressure changes?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "bass-surface-drum",
+    "step": "Shell",
+    "title": "Build a bass drum from offcuts",
+    "creator": "Mike Malone",
+    "url": "https://www.youtube.com/watch?v=L6s1rbz_RRQ",
+    "question": "Which stock choices would change the shell weight?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "cajon",
+    "step": "Assembly",
+    "title": "Build a box drum",
+    "creator": "Landing Bird Woodworking",
+    "url": "https://www.youtube.com/watch?v=Aj-9sD1A40w",
+    "question": "When does the maker close the last face?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "djembe",
+    "step": "Head",
+    "title": "Replace a rope-tuned head",
+    "creator": "John Paul Hernandez",
+    "url": "https://www.youtube.com/watch?v=6g91Ce_Rxsg",
+    "question": "How are the hoops aligned before tensioning?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "dundun",
+    "step": "Shell",
+    "title": "A sangban with a metal body",
+    "creator": "Vytautas Švažas",
+    "url": "https://www.youtube.com/watch?v=RPsIMu4yPN4",
+    "question": "How would the rim and lacing change on a wooden body?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "frame-drum",
+    "step": "Frame",
+    "title": "Bendir construction",
+    "creator": "Bendir Atölyesi",
+    "url": "https://www.youtube.com/watch?v=A3iiDAQbl0o",
+    "question": "Where do the tension fittings sit relative to the rim?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "udu",
+    "step": "Clay",
+    "title": "Form an udu",
+    "creator": "Rick",
+    "url": "https://www.youtube.com/watch?v=PIEXYq_32WM",
+    "question": "How are the neck and body joined?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "steel-tongue-drum",
+    "step": "Fabrication",
+    "title": "Build a steel tongue drum",
+    "creator": "Jonathan Neumann",
+    "url": "https://www.youtube.com/watch?v=Du8f0T_KgDo",
+    "question": "Which cuts set the vibrating length?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "tongue-drum",
+    "step": "Tuning",
+    "title": "Shape and tune wood tongues",
+    "creator": "Wood U Make It",
+    "url": "https://www.youtube.com/watch?v=_1YiC1bz-pg",
+    "question": "What changes between successive pitch checks?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "wood-shell-tongue-drum",
+    "step": "Shell",
+    "title": "Lay out a wooden tongue drum",
+    "creator": "Jeff Martin",
+    "url": "https://www.youtube.com/watch?v=bzV0Iey8ayQ",
+    "question": "Where is the top supported?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "array-mbira",
+    "step": "Tuning",
+    "title": "Check an mbira key",
+    "creator": "MBIRA the Non-Profit Organization",
+    "url": "https://www.youtube.com/watch?v=f4w2jwWQKHs",
+    "question": "How would the tuning method change for stacked rows?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "carillon",
+    "step": "Tuning",
+    "title": "Inside a bell foundry",
+    "creator": "Taylor's Bellfoundry",
+    "url": "https://www.youtube.com/watch?v=3EVCHyqh42w",
+    "question": "Which partials are checked separately?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "celesta",
+    "step": "Action",
+    "title": "Follow a celesta build",
+    "creator": "SWR Handwerkskunst",
+    "url": "https://www.youtube.com/watch?v=VYzllvP4GXI",
+    "question": "Where is hammer alignment adjusted?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "daxophone",
+    "step": "Tongue",
+    "title": "A simple daxophone",
+    "creator": "Shane Speal",
+    "url": "https://www.youtube.com/watch?v=f6_M2JNR0tQ",
+    "question": "Which end of the tongue is constrained?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "glass-armonica",
+    "step": "Glass",
+    "title": "Visit a glass harmonica maker",
+    "creator": "ThomasBloch_Armonica_Ondes",
+    "url": "https://www.youtube.com/watch?v=g_kPOI5wPZE",
+    "question": "How is a bowl supported on the shaft?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "glockenspiel",
+    "step": "Tuning",
+    "title": "Retune an aluminum bar",
+    "creator": "Bruce Clarke",
+    "url": "https://www.youtube.com/watch?v=bdgd7EGeIvA",
+    "question": "How is pitch checked before and after the change?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "handpan",
+    "step": "Forming",
+    "title": "Follow a handpan build",
+    "creator": "Daniels Made Handpans",
+    "url": "https://www.youtube.com/watch?v=b47k94fHZc8",
+    "question": "Where do forming and tuning alternate?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "marimba",
+    "step": "Tuning",
+    "title": "Compare bar tuning by ear and measurement",
+    "creator": "Zion Marimba",
+    "url": "https://www.youtube.com/watch?v=5PesHXkN2M8",
+    "question": "Which parts of the bar affect the pitch?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "marimba",
+    "step": "Modeling",
+    "title": "Model a marimba bar",
+    "creator": "Altair",
+    "url": "https://www.youtube.com/watch?v=66H-08HocGM",
+    "question": "Which assumptions could you check on a physical blank?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "music-box",
+    "step": "Mechanism",
+    "title": "Trace a wind-up movement",
+    "creator": "engineerguy",
+    "url": "https://www.youtube.com/watch?v=COty6_oDEkk",
+    "question": "How does the cylinder engage each tooth?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "tuned-slit-drum-bank",
+    "step": "Shell",
+    "title": "Make a single slit drum",
+    "creator": "Steve Ramsey - Woodworking for Mere Mortals",
+    "url": "https://www.youtube.com/watch?v=D-u0CKHCurk",
+    "question": "How could one repeat the layout across a bank?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "waterphone",
+    "step": "Pickup",
+    "title": "A waterphone-inspired experiment",
+    "creator": "Cash Mattock",
+    "url": "https://www.youtube.com/watch?v=3hPvDiSJq5M",
+    "question": "What changes when a pickup is added?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "xylophone",
+    "step": "Tuning",
+    "title": "Tune xylophone bars",
+    "creator": "Zion Marimba",
+    "url": "https://www.youtube.com/watch?v=vUafx7eUXys",
+    "question": "How are bars supported for a repeatable reading?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "acoustic-violin",
+    "step": "Inlay",
+    "title": "Study purfling at the corners",
+    "creator": "Mekwok Studio",
+    "url": "https://www.youtube.com/watch?v=HEx66yOrpic",
+    "question": "How does the channel follow the arch near the corner?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "clavichord",
+    "step": "Action",
+    "title": "Build a clavichord",
+    "creator": "Valentin Lucas Richter",
+    "url": "https://www.youtube.com/watch?v=kGZTAk9B24Y",
+    "question": "How do the keys and strings line up?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "electric-violin",
+    "step": "Machining",
+    "title": "Shape an electric violin body",
+    "creator": "Highline Guitars",
+    "url": "https://www.youtube.com/watch?v=Au4pUToHRdA",
+    "question": "Which faces locate the work between operations?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "erhu",
+    "step": "Workshop",
+    "title": "Visit an erhu workshop",
+    "creator": "Eight Tones Music",
+    "url": "https://www.youtube.com/watch?v=LX-lyuBcBz8",
+    "question": "How does the maker fit the neck to the body?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "guzheng",
+    "step": "Workshop",
+    "title": "Follow a guzheng build",
+    "creator": "Eight Tones Music",
+    "url": "https://www.youtube.com/watch?v=IB_BXSYs2mU",
+    "question": "Where does the board gain its curvature?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "harpsichord",
+    "step": "Action",
+    "title": "Make harpsichord jacks",
+    "creator": "DEREMIGIS",
+    "url": "https://www.youtube.com/watch?v=u2DjyndLaWk",
+    "question": "What keeps the tongue moving freely?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "hurdy-gurdy",
+    "step": "Mechanism",
+    "title": "Inside a hurdy-gurdy build",
+    "creator": "Discovery UK",
+    "url": "https://www.youtube.com/watch?v=wfjWEqAP4WM",
+    "question": "How is the wheel aligned to the strings?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "kora",
+    "step": "Body",
+    "title": "Making a kora",
+    "creator": "Marc Pevar",
+    "url": "https://www.youtube.com/watch?v=J5AESYxUy78",
+    "question": "How is the soundboard attached to the body?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "lyre",
+    "step": "Bridge",
+    "title": "Fit a lyre bridge",
+    "creator": "The Forest Mill",
+    "url": "https://www.youtube.com/watch?v=lKIgBsDeH34",
+    "question": "How are string spacing and foot contact checked?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "ngoni",
+    "step": "Skin",
+    "title": "Fit an ngoni skin",
+    "creator": "alkhaly",
+    "url": "https://www.youtube.com/watch?v=CoH9IMkmo4Y",
+    "question": "How is the edge secured evenly?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "nyckelharpa",
+    "step": "Keybox",
+    "title": "A nyckelharpa workshop",
+    "creator": "Rita Leydon",
+    "url": "https://www.youtube.com/watch?v=UEVolmHI5rE",
+    "question": "What keeps neighboring keys clear?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "pianola",
+    "step": "Restoration",
+    "title": "Rebuild striker pneumatics",
+    "creator": "Nate Otto",
+    "url": "https://www.youtube.com/watch?v=BZ76rsz-sGw",
+    "question": "How are the moving parts sealed?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "pipa",
+    "step": "Body",
+    "title": "Pipa construction",
+    "creator": "Meet in Shanghai",
+    "url": "https://www.youtube.com/watch?v=dKeM8tOwMzU",
+    "question": "At which stage is the face fitted?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "andean-duct-flutes",
+    "step": "Pipework",
+    "title": "Follow a pipe maker",
+    "creator": "SWR Handwerkskunst",
+    "url": "https://www.youtube.com/watch?v=ZkbZWjixqfg",
+    "question": "Which pipe details transfer to a small organ?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "chalumeau",
+    "step": "Reed",
+    "title": "A polymer tube chalumeau",
+    "creator": "Linsey Pollak",
+    "url": "https://www.youtube.com/watch?v=vSz7qZA88_c",
+    "question": "Which details depend on the tube material?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "clarinet",
+    "step": "Keywork",
+    "title": "Fit clarinet keys",
+    "creator": "MusicMedic.com",
+    "url": "https://www.youtube.com/watch?v=bkjI3J4vEas",
+    "question": "How is key alignment distinguished from bore work?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "didgeridoo",
+    "step": "Bore",
+    "title": "Split and hollow a didgeridoo",
+    "creator": "primaltones",
+    "url": "https://www.youtube.com/watch?v=bV-1v1AhunA",
+    "question": "How are the halves registered again?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "duduk",
+    "step": "Experiment",
+    "title": "A copper duduk adaptation",
+    "creator": "Linsey Pollak",
+    "url": "https://www.youtube.com/watch?v=Q_CqGJtCnmE",
+    "question": "Which reed details differ from a conventional duduk?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "flutes",
+    "step": "Voicing",
+    "title": "Shape a wooden flute head joint",
+    "creator": "Ariel Louis Art",
+    "url": "https://www.youtube.com/watch?v=EbcLGsjZ400",
+    "question": "How does the inner edge differ from the outer opening?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "fujara",
+    "step": "Workshop",
+    "title": "Follow a fujara build",
+    "creator": "Winne Clement",
+    "url": "https://www.youtube.com/watch?v=PRfyJFDx7b0",
+    "question": "Which operations establish the windway?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "gemshorn",
+    "step": "Voicing",
+    "title": "Build a gemshorn",
+    "creator": "JJCh Workshop",
+    "url": "https://www.youtube.com/watch?v=u-a5c32cvZQ",
+    "question": "How is the block fitted to an irregular cavity?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "irish-flute",
+    "step": "Workshop",
+    "title": "Visit an Irish flute maker",
+    "creator": "Irish Wooden Flutes by Steffen Gabriel",
+    "url": "https://www.youtube.com/watch?v=XMuPsPFRueM",
+    "question": "Which dimensions are checked during fitting?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "kaval-alghosazi-flutes",
+    "step": "Bore",
+    "title": "Make a kaval",
+    "creator": "Winne Clement",
+    "url": "https://www.youtube.com/watch?v=hLYc9YSldXk",
+    "question": "What establishes the blowing edge?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "drone-flutes",
+    "step": "Layout",
+    "title": "Build a low D drone flute",
+    "creator": "BlueBearFlutes",
+    "url": "https://www.youtube.com/watch?v=rDKa-CjLDkk",
+    "question": "How do the two passages stay separate?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "portative-organ",
+    "step": "Wind supply",
+    "title": "Complete a small organ bellows",
+    "creator": "Nippocast",
+    "url": "https://www.youtube.com/watch?v=_jFFc2mG4Ew",
+    "question": "Where can leakage occur at the folds?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "shakuhachi",
+    "step": "Bore",
+    "title": "Study shakuhachi bore work",
+    "creator": "Tiger Steven",
+    "url": "https://www.youtube.com/watch?v=r7ja8PU04vE",
+    "question": "How are changes checked along the length?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "siku-zampona",
+    "step": "Tuning",
+    "title": "Tune a PVC pan flute",
+    "creator": "TALLER DE MUSICA PROF. BRAVO",
+    "url": "https://www.youtube.com/watch?v=yGauukRqHrA",
+    "question": "Which corrections might change for cane?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "ocarina",
+    "step": "Ceramics",
+    "title": "Inside an ocarina workshop",
+    "creator": "Workmanship 워크맨쉽",
+    "url": "https://www.youtube.com/watch?v=R4vvC6j3KdA",
+    "question": "When are the air passage and edge formed?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "transverse-flute",
+    "step": "Voicing",
+    "title": "Study the embouchure in wood",
+    "creator": "Ariel Louis Art",
+    "url": "https://www.youtube.com/watch?v=EbcLGsjZ400",
+    "question": "What changes when adapting the opening to fired clay?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  },
+  {
+    "slug": "vessel-flutes",
+    "step": "Clay",
+    "title": "Make an ocarina as a vessel flute",
+    "creator": "San José Museum of Art",
+    "url": "https://www.youtube.com/watch?v=fsWLV08VDzc",
+    "question": "What establishes the first speaking edge?",
+    "checked": "2026-12-26",
+    "status": "listing"
+  }
+]
